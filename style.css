@@ -67,4 +67,6 @@ font-size : 45px;
 .info {
     background-color: #4f007f;
     text-align : left;
+    border : 5px solid #ff7f00;
+    padding : 3px.;
 }
