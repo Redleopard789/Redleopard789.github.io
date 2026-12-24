@@ -1,7 +1,10 @@
 body {
+    font-family : Arial;
+}
+
+.main {
     background-color : #bfbfbf;
     color : #00003f;
-    font-family : Arial;
     border : 15px solid #3f3f3f;
     padding : 10px;
 }
