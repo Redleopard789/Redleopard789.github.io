@@ -1,0 +1,31 @@
+body {
+    font-family : Arial
+}
+
+.main {
+    background-color: #0000ff;
+    border : solid 10px #2f7fff;
+    padding : 20px;
+    color : #ffffff
+}
+
+h1 {
+    font-size: 60px;
+}
+
+img {
+display: block;
+margin: 0 auto;
+width : 80%
+}
+
+figure {
+color : #ffffff;
+text-align: center;
+border: 5px solid #ffffff;
+padding: 15px;
+}
+
+p {
+    font-size: 40px;
+}
