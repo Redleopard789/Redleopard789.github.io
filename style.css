@@ -1,7 +1,9 @@
-
 body {
-background-color : #1a1a1a;
 font-family : Arial;
+}
+
+.main {
+background-color : #1a1a1a;
 border : 10px solid #000000;
 padding: 15px;
 }
