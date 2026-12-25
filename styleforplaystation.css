@@ -29,3 +29,31 @@ padding: 15px;
 p {
     font-size: 40px;
 }
+
+h6 {
+    font-size : 20px;
+}
+
+.footer {
+    background-color : #ff7f00;
+    text-align : left;
+}
+
+.boxes {
+background: #0000ff;
+padding: 30px;
+border-radius: 15px;
+border: 1px solid #bfbfbf;
+text-align: center;
+}
+
+.box {
+            display: grid;
+            grid-template-columns: repeat(
+                auto-fit,
+                minmax(220px, 1fr)
+            );
+            gap: 20px;
+            margin-top: 30px;
+            margin-bottom: 30px;
+}
